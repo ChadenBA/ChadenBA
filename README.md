@@ -1,115 +1,48 @@
-<h1 align="center">Hi 👋, I'm Chaden</h1>
-<h3 align="center">
-  🌍 Web Developer | ⚡ DevOps/DevSecOps Enthusiast | 🔐 Cybersecurity Explorer  
-</h3>
-<p align="center">
-  <img src="https://media2.giphy.com/media/B5QDyiw4j8Xrq/giphy.gif?cid=6c09b952vh7juv8dt9ehoxrrs7ckn8josbvuat2trrc8wv5n" width="300"/>
-</p>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=chadenba&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-</p>
-
----
-
-### 🚀 About Me
-- 🌱 Currently learning **DevOps | DevSecOps | Cloud | Cybersecurity**  
-- 👯 Looking to collaborate on **DevOps & Security projects**  
-- 👨‍💻 My work: [GitHub Portfolio](https://github.com/ChadenBA)  
-- 💬 Ask me about **Node.js, Jenkins, CI/CD, ELK, Docker, Wireshark, Nmap, Burp Suite**  
-- 📫 Reach me at: **chedenbenammar@gmail.com**
-
----
-
-### 🌐 Connect with Me
-<p align="left">
-  <a href="https://www.linkedin.com/in/chaden-ben-ammar/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
-  </a>
-</p>
-
----
-
-## 🚀 My Tech Stack  
-
-<details>
-<summary>💻 Programming & Scripting</summary>
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-
-</details>
-
-<details>
-<summary>🌐 Frontend Development</summary>
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-</details>
-
-<details>
-<summary>⚙️ Backend & Databases</summary>
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-
-</details>
-
-<details>
-<summary>☁️ DevOps & Cloud</summary>
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![NGINX](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-</details>
-
-<details>
-<summary>📊 Monitoring & Tools</summary>
-
-![Elastic](https://img.shields.io/badge/Elastic-005571?style=for-the-badge&logo=elastic&logoColor=white)
-![Kibana](https://img.shields.io/badge/Kibana-005571?style=for-the-badge&logo=kibana&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
-</details>
-
-<details>
-<summary>🔐 Cybersecurity Toolkit</summary>
-
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burp-suite&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2E8B57?style=for-the-badge&logo=metasploit&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-5A5A5A?style=for-the-badge&logo=owasp&logoColor=white)
-
-</details>
-
----
-
-## 📊 GitHub Stats  
+<h1 align="center">Chaden Ben Ammar</h1>
+<h3 align="center">Junior DevSecOps & Cloud Engineer · Teleinformatics Engineer (2026)</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chadenba&show_icons=true&theme=tokyonight" alt="stats" />
+  <a href="https://www.linkedin.com/in/chaden-ben-ammar/">LinkedIn</a> ·
+  <a href="https://chaden-ben-ammar-git-masterchadens-projects.vercel.app">Portfolio</a> ·
+  <a href="mailto:chedenbenammar@gmail.com">chedenbenammar@gmail.com</a>
 </p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chadenba&theme=tokyo-night" alt="activity graph"/>
-</p>
-
 
 ---
 
+### About
 
+I build and secure cloud infrastructure: Kubernetes on Azure provisioned with Terraform, delivery through GitOps,
+secrets in Vault, and monitoring that tells you what broke and where.
+
+- **Final-year project at OliveSoft:** cloud-agnostic deployment, CI/CD and observability for **OLIA**, a Generative AI platform
+  (AKS, Terraform, Ansible, Helm, Argo CD, HashiCorp Vault, Istio mTLS, Prometheus, Grafana, Loki).
+- **Cybersecurity & DevOps internship at EventokenX (Lyon, remote):** GitHub Actions pipelines with vulnerability scanning,
+  centralised logging and monitoring with ELK, Prometheus and Grafana.
+- **5 Oracle Cloud certifications**, including OCI 2025 DevOps Professional and Multicloud Architect Professional.
+- **TryHackMe:** top 1%, 365-day streak.
+
+Open to junior DevOps, DevSecOps, Cloud and Platform Engineering roles in Europe.
+
+---
+
+### Featured projects
+
+| Project | What it shows | Stack |
+|---|---|---|
+| [**InventoryApp**](https://github.com/ChadenBA/inventoryapp) | 11-stage Jenkins pipeline: build, unit tests, SonarQube, OWASP Dependency-Check, Trivy image scan, Nexus publishing, Kubernetes deployment | Jenkins · SonarQube · Trivy · Nexus · Docker · Kubernetes · Java |
+| [**RecipeApp**](https://github.com/ChadenBA/RecipeApp) | GitHub Actions pipeline: Maven build and tests, Trivy filesystem and image scans, Docker Hub push, Kubernetes deployment | GitHub Actions · Trivy · Docker · Kubernetes · Spring Boot |
+| [**TuniTour**](https://github.com/ChadenBA/TuniTour) | MERN app containerised with Docker Compose, logs centralised with the ELK Stack, API tests with Jest and SuperTest | Docker Compose · ELK Stack · Node.js · React · MongoDB |
+
+---
+
+### Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=azure,kubernetes,docker,terraform,ansible,githubactions,jenkins,prometheus,grafana,elasticsearch,nginx,linux,bash,python,java,postgres,mongodb,git" alt="Tech stack icons" />
+</p>
+
+- **Cloud & containers:** Azure (AKS, ACR), Oracle Cloud (OCI), AWS, Docker, Kubernetes, Helm
+- **IaC & CI/CD:** Terraform, Ansible, GitHub Actions, Jenkins, Argo CD (GitOps), Maven, Nexus
+- **Security:** HashiCorp Vault, Istio mTLS, Kubernetes Network Policies, Trivy, SonarQube, OWASP Dependency-Check, Wireshark, Nmap, Burp Suite
+- **Observability:** Prometheus, Grafana, Loki, ELK Stack
+- **Languages:** Python, Bash, Java, JavaScript, SQL
